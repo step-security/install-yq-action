@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "composite",
+  "upstream": {
+    "repository": "dcarbone/install-yq-action",
+    "synced_tag": "v1.3.1",
+    "synced_commit": "4075b4dca348d74bd83f2bf82d30f25d7c54539b",
+    "archived": false
+  }
+}
